@@ -1,0 +1,10 @@
+:root{
+  --river-night: #0E3F3C; /* primary */
+  --foam: #EAF2E6; /* paper */
+  --deck-lamp: #F6C445; /* accent */
+  --hull-red: #D8442B; /* support */
+  --bilge: #0A2624; /* ink */
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-text: "Bricolage Grotesque Text", system-ui, sans-serif;
+  --font-local: "Anek Bangla", system-ui, sans-serif;
+}

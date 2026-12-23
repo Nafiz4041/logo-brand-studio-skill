@@ -1,0 +1,8 @@
+{
+  "name": "logo-brand-studio",
+  "version": "1.1.0",
+  "description": "Logo and brand guidelines studio: finds a meaningful idea from any brief, draws it as real vector geometry, tests it, and builds a full brand book (HTML + PDF) and logo file kit. Supports Bangla and other scripts.",
+  "author": { "name": "Nafiz4041" },
+  "license": "MIT",
+  "keywords": ["logo", "branding", "brand-guidelines", "identity", "wordmark", "svg", "bangla", "design"]
+}

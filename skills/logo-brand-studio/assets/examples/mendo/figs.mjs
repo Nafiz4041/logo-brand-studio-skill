@@ -1,0 +1,7 @@
+// Pattern (slipped tiles with staples), device pictures and motion steps.
+export default async (d) => { const { rect, move, subtract, unite, path, intersect } = d, B = '#1D3BC1', P = '#FF9DB5', N = '#15161F', W = '#F8F3F4';
+  const staple = (w, hL, hR, t, r = 8) => path(`M0 ${hL}V${r}Q0 0 ${r} 0H${w - r}Q${w} 0 ${w} ${r}V${hR}H${w - t}V${t}H${t}V${hL}Z`), L = (item, fill, role = 'primary') => ({ id: 'x' + Math.random().toString(36).slice(2, 6), role, fill, item });
+  const mk = (slip, up, crack = 0) => [L([move(rect(0, 0, 150, 300), -crack, 0), move(rect(150, slip, 150, 300), crack, 0)], B), ...(up === null ? [] : [L(move(staple(180, 146, 146 + slip, 58), 60, 88 - up), P, 'accent')])], box = [-60, -110, 420, 520];
+  const dev = (bg, a, s, x) => ({ box: [0, 0, 500, 750], layers: [L(rect(0, 0, 500, 750), bg), L([rect(-10, 250, 260, 600), rect(250, 330, 260, 600)], a), L(move(staple(200, 190, 270, 62), 150 + x, 180), s)] });
+  const t = []; for (let i = -1; i < 5; i++) for (let j = -1; j < 3; j++) t.push(move(staple(74, 66, 90, 24, 4), i * 150 + (j % 2 ? 75 : 0) + 38, j * 150 + 30)); const tile = rect(0, 0, 300, 300);
+  return { m1: { box, layers: mk(0, null) }, m2: { box, layers: mk(60, null, 14) }, m3: { box, layers: mk(60, 110, 0) }, m4: { box, layers: mk(60, 0) }, d1: dev(P, B, W, 0), d2: dev(W, P, B, 0), d3: dev(B, N, P, 0), pattern: { box: [0, 0, 300, 300], layers: [L(t.map((x) => intersect(x, tile)).filter((x) => x.bounds.width > 1), B)] } }; };

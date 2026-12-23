@@ -1,0 +1,6 @@
+{
+  "name": "logo-brand-studio",
+  "owner": { "name": "Nafiz4041" },
+  "metadata": { "description": "Logo and brand guidelines skill for Claude.", "version": "1.1.0" },
+  "plugins": [{ "name": "logo-brand-studio", "source": "./", "description": "Logo and brand guidelines studio for Claude.", "version": "1.1.0", "category": "design" }]
+}

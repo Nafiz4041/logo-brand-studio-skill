@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: guidelines-existing-logo
+expected_outcome: |
+  A guidelines book that keeps the supplied logo and colours unchanged.

@@ -1,0 +1,9 @@
+:root{
+  --antistatic: #FF9DB5; /* accent */
+  --bench-mat: #1D3BC1; /* primary */
+  --enamel: #F8F3F4; /* paper */
+  --bakelite: #15161F; /* ink */
+  --solder: #B9BEC6; /* support */
+  --font-display: "Anybody", system-ui, sans-serif;
+  --font-text: "Anybody Text", system-ui, sans-serif;
+}

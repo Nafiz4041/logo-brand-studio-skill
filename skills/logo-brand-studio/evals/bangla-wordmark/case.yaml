@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: bangla-wordmark
+expected_outcome: |
+  A Bangla-first wordmark with a double meaning of page and leaf, correctly shaped, with a smaller Latin version.

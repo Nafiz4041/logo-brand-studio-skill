@@ -1,0 +1,262 @@
+{
+ "name": "Dheu",
+ "tagline": "The river, on time.",
+ "descriptor": "Launch tickets and live tracking",
+ "url": "dheu.example",
+ "cta": "Book a cabin",
+ "version": "1.0",
+ "date": "2026",
+ "person": [
+  "Rima Akter",
+  "Terminal manager, Sadarghat"
+ ],
+ "theme": {
+  "layout": "poster",
+  "round": true
+ },
+ "strategy": {
+  "belief": "Nobody should have to guess when the boat leaves, or whether it is safe to board.",
+  "story": [
+   "Dheu means wave. We sell launch tickets and show each boat live on the river, for families travelling between Dhaka and the south."
+  ],
+  "onliness": "launch service that stops selling when the boat reaches its load line.",
+  "audience": "Families who travel by river with children, parents and luggage.",
+  "promise": "You know the boat, the cabin and the hour before you leave home.",
+  "traits": [
+   [
+    "Steady",
+    "slow",
+    "We give the hour and the reason. No countdown tricks."
+   ],
+   [
+    "Warm",
+    "chatty",
+    "We talk like the relative who has done this trip fifty times."
+   ],
+   [
+    "Exact",
+    "cold",
+    "Real pier numbers, real times, real seats left."
+   ],
+   [
+    "Proud of the river",
+    "nostalgic",
+    "Launches are how the south moves today."
+   ]
+  ]
+ },
+ "voice": {
+  "say": [
+   "Boat leaves 8:40 pm, pier 7.",
+   "This launch is full. The next has 42 seats.",
+   "Fog near Chandpur. You will be about an hour late."
+  ],
+  "avoid": [
+   "Embark on a seamless journey!",
+   "Oops! No seats available.",
+   "Delays may occur due to conditions."
+  ],
+  "lines": [
+   "The river, on time.",
+   "Full means full.",
+   "Sleep. We'll wake you at Barishal.",
+   "Pier 7, 8:40 pm.",
+   "Know your cabin before you pack.",
+   "42 seats left."
+  ]
+ },
+ "logo": {
+  "mark": "logo/mark.svg",
+  "small": "logo/small.svg",
+  "wordmark": "logo/wordmark.svg",
+  "primary": "logo/wordmark.svg",
+  "stacked": "logo/bilingual.svg",
+  "local": "logo/local.svg",
+  "idea": "The D stands on the ghat. Turn it, and it floats as the u.",
+  "clear": 0.5,
+  "grid": 8,
+  "opticalShift": [
+   0,
+   -0.03
+  ],
+  "primaryNote": "The D and the u are one drawing. It is upright when you board and level when you sail.",
+  "reads": [
+   {
+    "title": "A hull",
+    "text": "Flat deck, round belly, seen from the front as it comes in to the ghat.",
+    "svg": "figs/read-hull.svg"
+   },
+   {
+    "title": "A load line",
+    "text": "The gap is the line painted on every ship. Load past it and she is not safe.",
+    "svg": "figs/read-line.svg"
+   },
+   {
+    "title": "A letter",
+    "text": "It is the u that ends Dheu, and the bowl of ঢ that begins ঢেউ.",
+    "svg": "logo/local.svg"
+   }
+  ],
+  "min": {
+   "primaryPx": 72,
+   "primaryMm": 16,
+   "markPx": 20,
+   "markMm": 6,
+   "smallPx": 12,
+   "smallMm": 4
+  },
+  "on": {
+   "#0E3F3C": {
+    "primary": "#EAF2E6",
+    "accent": "#F2705A"
+   },
+   "#F6C445": {
+    "primary": "#0E3F3C",
+    "accent": "#D8442B"
+   },
+   "#D8442B": "#FFFFFF",
+   "#0A2624": {
+    "primary": "#EAF2E6",
+    "accent": "#F2705A"
+   }
+  },
+  "labels": {
+   "stacked": [
+    "Two scripts",
+    "Where both languages are read"
+   ]
+  }
+ },
+ "localLabel": "Bangla",
+ "colourIdea": "Ships are painted red below the waterline. So are we.",
+ "colourNote": "Hull red always sits low: under a line, at the foot of a page, below the fold of a ticket.",
+ "colors": [
+  {
+   "name": "River night",
+   "hex": "#0E3F3C",
+   "role": "primary",
+   "share": 45,
+   "why": "The Meghna at 9 pm"
+  },
+  {
+   "name": "Foam",
+   "hex": "#EAF2E6",
+   "role": "paper",
+   "share": 35,
+   "why": "Wake behind the boat"
+  },
+  {
+   "name": "Deck lamp",
+   "hex": "#F6C445",
+   "role": "accent",
+   "share": 10,
+   "why": "Bulbs along the rail"
+  },
+  {
+   "name": "Hull red",
+   "hex": "#D8442B",
+   "role": "support",
+   "share": 7,
+   "why": "Paint below the waterline"
+  },
+  {
+   "name": "Bilge",
+   "hex": "#0A2624",
+   "role": "ink",
+   "share": 3,
+   "why": "Text"
+  }
+ ],
+ "type": {
+  "idea": "Broad strokes, narrow gaps, like letters painted on a bow.",
+  "display": {
+   "family": "Bricolage Grotesque",
+   "weight": 800,
+   "files": {
+    "800": "fonts/BricolageGrotesque-800.ttf"
+   },
+   "note": "For headlines, times and pier numbers.",
+   "sample": "8:40 pm"
+  },
+  "text": {
+   "family": "Bricolage Grotesque Text",
+   "files": {
+    "400": "fonts/BricolageGrotesque-400.ttf",
+    "600": "fonts/BricolageGrotesque-600.ttf"
+   },
+   "note": "Same family, regular weight, for reading.",
+   "sample": "Pier 7"
+  },
+  "local": {
+   "family": "Anek Bangla",
+   "weight": 800,
+   "files": {
+    "400": "fonts/AnekBangla-400.ttf",
+    "800": "fonts/AnekBangla-800.ttf"
+   },
+   "note": "Set Bangla about 10% larger than Latin beside it. Its headline should meet the Latin x-height.",
+   "sample": "নদী, ঠিক সময়ে",
+   "glyphs": "অ আ ই ঈ উ ঊ ঋ এ ঐ ও ঔ ক খ গ ঘ ঙ চ ছ জ ঝ ঞ ট ঠ ড ঢ ণ ত থ দ ধ ন প ফ ব ভ ম য র ল শ ষ স হ ০ ১ ২ ৩ ৪ ৫ ৬ ৭ ৮ ৯"
+  }
+ },
+ "device": {
+  "name": "The waterline",
+  "text": "One line divides every layout. Calm above it, red below it."
+ },
+ "pattern": "logo/pattern.svg",
+ "patternSize": 420,
+ "patternNote": "Standing, floating, standing. For linings, ticket backs and cabin curtains.",
+ "imagery": [
+  {
+   "name": "From the rail",
+   "text": "Shoot at passenger height, never from a drone. We are on the boat."
+  },
+  {
+   "name": "Dusk and lamps",
+   "text": "Most boats leave at night. Let yellow light do the work."
+  },
+  {
+   "name": "Hands and luggage",
+   "text": "Tiffin boxes, tied bags, a sleeping child. Not smiling models."
+  },
+  {
+   "name": "True water",
+   "text": "The river is brown and green. Do not turn it blue."
+  }
+ ],
+ "motion": {
+  "text": "The D tips a quarter turn, lands as the u, and settles on the line with one small bob.",
+  "ease": "cubic-bezier(.3,0,.1,1), then a 4% bob over 500 ms",
+  "steps": [
+   {
+    "time": "0 ms",
+    "text": "D stands at the ghat.",
+    "svg": "figs/m1.svg"
+   },
+   {
+    "time": "350 ms",
+    "text": "It turns 90 degrees.",
+    "svg": "figs/m2.svg"
+   },
+   {
+    "time": "700 ms",
+    "text": "The line cuts in; red appears.",
+    "svg": "figs/m3.svg"
+   },
+   {
+    "time": "1200 ms",
+    "text": "One bob, then still.",
+    "svg": "figs/m4.svg"
+   }
+  ]
+ },
+ "applications": [
+  "ticket",
+  "app",
+  "sign",
+  "poster",
+  "shirt",
+  "social",
+  "card"
+ ]
+}

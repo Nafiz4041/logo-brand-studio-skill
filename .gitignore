@@ -1,0 +1,4 @@
+# Test copies and font files stay local (font.mjs downloads fonts again)
+comparison/
+demo/*/fonts/
+node_modules/

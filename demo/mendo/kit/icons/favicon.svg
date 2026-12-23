@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-93.24 -63.24 486.49 486.49"><rect x="-93.24" y="-63.24" width="486.49" height="486.49" rx="97.30" fill="#1D3BC1"/>
+  
+  <path id="plate" data-role="primary" fill="#F8F3F4" fill-rule="nonzero" d="M0,300v-300h150v60h150v300h-150v-60zM60,96v138h58v-88h64v148h58v-198c0,-5.33 -2.67,-8 -8,-8h-164c-5.33,0 -8,2.67 -8,8z"/>
+
+</svg>

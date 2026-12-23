@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 360" role="img" aria-label="mendo mark">
+  <title>mendo mark</title>
+  <path id="plate" data-role="primary" fill="#1D3BC1" fill-rule="nonzero" d="M0,300v-300h150v60h150v300h-150v-60zM60,96v138h58v-88h64v148h58v-198c0,-5.33 -2.67,-8 -8,-8h-164c-5.33,0 -8,2.67 -8,8z"/>
+  <path id="staple" data-role="accent" fill="#FF9DB5" fill-rule="nonzero" d="M60,234v-138c0,-5.33 2.67,-8 8,-8h164c5.33,0 8,2.67 8,8v198h-58v-148h-64v88z"/>
+</svg>

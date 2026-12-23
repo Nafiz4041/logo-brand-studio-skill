@@ -1,0 +1,6 @@
+// Book figures: three readings and four motion steps, all made from the mark itself.
+export default async (d) => { const fs = await import('node:fs'); const ds = [...fs.readFileSync('logo/mark.svg', 'utf8').matchAll(/ d="([^"]+)"/g)].map((m) => d.path(m[1])), R = '#0E3F3C', K = '#D8442B', Y = '#F6C445';
+  const hull = d.subtract(d.path('M0 0H300V96C300 218.4 240 300 150 300C60 300 0 218.4 0 96Z'), d.unite(d.rect(110, -10, 80, 112), d.circle(150, 102, 40)));
+  const tf = (p, deg, dy = 0) => { const c = p.clone({ insert: false }); c.rotate(deg, [150, 150]); c.translate([0, dy]); return c; }, box = [-60, -60, 420, 420], line = d.rect(-60, 214, 420, 10);
+  return { 'read-hull': { box, layers: [{ id: 'a', fill: R, item: hull }] }, 'read-line': { box, layers: [{ id: 'a', fill: '#C9D6CB', item: [ds[0], ds[1]] }, { id: 'l', fill: K, item: d.subtract(d.stroke(d.open('M-60 194C60 194 80 234 150 234C220 234 240 194 360 194'), 12), d.rect(-200, -200, 1, 1)) }] },
+    m1: { box, layers: [{ id: 'a', fill: R, item: tf(hull, -90) }] }, m2: { box, layers: [{ id: 'a', fill: R, item: tf(hull, -38, -10) }] }, m3: { box, layers: [{ id: 'a', fill: R, item: tf(ds[0], -7) }, { id: 'k', role: 'accent', fill: K, item: tf(ds[1], -7) }] }, m4: { box, layers: [{ id: 'a', fill: R, item: ds[0] }, { id: 'k', role: 'accent', fill: K, item: ds[1] }] } }; };
